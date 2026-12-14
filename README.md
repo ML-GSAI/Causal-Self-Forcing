@@ -29,7 +29,7 @@ Few-step autoregressive video world models are mostly distilled with Distributio
 </p>
 
 - **Stage 1 · Causal DF Training.** Camera control and causal Diffusion Forcing are jointly trained on top of a pretrained bidirectional video model.
-- **Stage 2 · Causal Self Forcing.** The frozen teacher, the critic and the few-step student are all initialized from the Stage 1 checkpoint. In each generator update step:
+- **Stage 2 · Symmetric DMD.** The frozen teacher, the critic and the few-step student are all initialized from the Stage 1 checkpoint. In each generator update step:
   1. **Rollout**: the few-step causal student generates a video on its own clean history.
   2. **Diffuse**: every block gets high noise from the DF training schedule.
   3. **Score**: the frozen DF teacher and the critic score all blocks in one block-causal pass.
