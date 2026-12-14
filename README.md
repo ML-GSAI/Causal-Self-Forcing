@@ -57,6 +57,14 @@ Selected results from the paper's WBench navigation comparison. All students are
 
 This work builds on [Wan2.2](https://github.com/Wan-Video/Wan2.2), [MiniMax H3](https://github.com/MiniMax-AI/MiniMax-H3) and [SolarWM](https://github.com/Junchao-cs/SolarWM). We thank the authors for releasing their code and models.
 
+## Community
+
+Welcome to join our WeChat group for discussions on Causal Self Forcing and interactive video world models:
+
+<p align="center">
+  <img src="assets/wechat_group.jpg" width="260" alt="Causal Self Forcing WeChat Group QR Code">
+</p>
+
 ## Citation
 
 ```bibtex
